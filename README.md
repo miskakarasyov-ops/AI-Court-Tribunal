@@ -1,11 +1,11 @@
 # AI Court Tribunal
 
-**Free local AI courtroom visual novel for Windows x64, by penton0.**
+**Free local AI courtroom simulator for Windows x64, by penton0.**
 
 [Download the game / Скачать игру](https://github.com/miskakarasyov-ops/AI-Court-Tribunal/releases/latest)
 
 ## Об игре
-AI Court Tribunal — одиночная судебная визуальная новелла на русском языке. Создавайте вымышленные дела, наблюдайте за заседаниями, изучайте показания и материалы, заявляйте ходатайства. Диалоги и решения генерируются локальной нейросетью.
+AI Court Tribunal — одиночный симулятор судебных заседаний на русском языке. Создавайте вымышленные дела, наблюдайте за заседаниями, изучайте показания и материалы, заявляйте ходатайства. Диалоги и решения генерируются локальной нейросетью.
 
 ## Установка
 1. Скачайте Windows-x64.zip из раздела Releases и распакуйте архив полностью.
